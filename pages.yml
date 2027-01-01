@@ -1,0 +1,52 @@
+media:
+  - name: cars
+    label: Foto auto
+    input: content
+    output: assets/cars
+content:
+  - name: cars
+    label: Auto in vendita
+    type: file
+    path: content/cars.json
+    format: json
+    fields:
+      - name: cars
+        label: Veicoli
+        type: object
+        list: true
+        fields:
+          - name: brand
+            label: Marca
+            type: string
+            required: true
+          - name: model
+            label: Modello
+            type: string
+            required: true
+          - name: price
+            label: Prezzo in euro
+            type: number
+          - name: year
+            label: Anno
+            type: number
+          - name: km
+            label: Chilometri
+            type: number
+          - name: fuel
+            label: Alimentazione
+            type: select
+            options: [Benzina, Diesel, Ibrida, Elettrica, GPL, Metano]
+          - name: transmission
+            label: Cambio
+            type: select
+            options: [Manuale, Automatico]
+          - name: description
+            label: Descrizione
+            type: text
+          - name: image
+            label: Percorso foto (es. assets/cars/fiat-panda.jpg)
+            type: string
+          - name: status
+            label: Stato
+            type: select
+            options: [disponibile, venduta]
