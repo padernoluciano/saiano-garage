@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "brand": "TOYOTA",
+    "model": "RAV4",
+    "price": 7500,
+    "year": 2011,
+    "km": 239990,
+    "fuel": "Diesel",
+    "transmission": "Manuale",
+    "image": "/assets/20261119_144133.jpg",
+    "status": "disponibile"
+  }
+]
