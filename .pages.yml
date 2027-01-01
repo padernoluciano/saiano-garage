@@ -1,13 +1,11 @@
 media:
-  input: assets/cars
-  output: /assets/cars
-
+  input: assets
+  output: /assets
 content:
   - name: cars
     label: Voitures en vente
     type: file
     path: content/cars.json
-    format: json
     list: true
     fields:
       - name: brand
@@ -30,11 +28,13 @@ content:
       - name: fuel
         label: Carburant
         type: select
-        options: [Benzina, Diesel, Ibrida, Elettrica, GPL, Metano]
+        options:
+          values: [Benzina, Diesel, Ibrida, Elettrica, GPL, Metano]
       - name: transmission
         label: Boîte de vitesses
         type: select
-        options: [Manuale, Automatico]
+        options:
+          values: [Manuale, Automatico]
       - name: description
         label: Description
         type: text
@@ -44,4 +44,5 @@ content:
       - name: status
         label: État
         type: select
-        options: [disponibile, venduta]
+        options:
+          values: [disponibile, venduta]
