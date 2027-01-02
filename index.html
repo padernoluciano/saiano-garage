@@ -43,6 +43,7 @@ h2{font-size:clamp(27px,3vw,36px);color:var(--navy);line-height:1.15;margin:0 0 
 .contact-card{background:#12245d;border:1px solid #2a407d;padding:25px;border-radius:14px}
 .contact-card p{margin:8px 0}.contact-card a{color:#8edcff;font-weight:700}
 footer{background:#050b2a;color:#c5cee3;padding:25px 0;font-size:13px}
+.social-links{display:inline-flex;align-items:center;gap:12px;margin-left:14px;vertical-align:middle}.social-links a{display:inline-flex;color:inherit;opacity:.85;transition:opacity .15s}.social-links a:hover{opacity:1}.social-links svg{width:19px;height:19px}
 .mobile-menu{display:none}
 @media(max-width:850px){.hero-inner,.info-grid{grid-template-columns:1fr}.hero-logo{width:145px;grid-row:1}.grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:580px){.nav{height:auto;min-height:70px;align-items:flex-start;padding:10px 0}.brand img{width:43px;height:43px}nav{gap:10px;flex-wrap:wrap;justify-content:flex-end;max-width:190px;font-size:12px}.grid{grid-template-columns:1fr}.hero{padding:48px 0}.section{padding:44px 0}.section-head{display:block}.filters input{width:100%}}
@@ -74,7 +75,7 @@ footer{background:#050b2a;color:#c5cee3;padding:25px 0;font-size:13px}
 <div class="contact-card"><strong>SAIANO GARAGE</strong><p>WhatsApp: <a href="https://wa.me/393480464346" target="_blank" rel="noopener">+39 348 046 4346</a></p><p>Email: <a href="mailto:info@saianogarage.it">info@saianogarage.it</a></p><p>Rodengo Saiano (BS), provincia di Brescia, Italia</p></div>
 </div></section>
 </main>
-<footer><div class="container">© <span id="year"></span> Saiano Garage · Rodengo Saiano (BS) · <a href="mailto:info@saianogarage.it">info@saianogarage.it</a></div></footer>
+<footer><div class="container">© <span id="year"></span> Saiano Garage · Rodengo Saiano (BS) · <a href="mailto:info@saianogarage.it">info@saianogarage.it</a><span class="social-links"><a href="https://www.facebook.com/people/Saiano-Garage/61598126049786/?mibextid=wwXIfr&amp;rdid=zomzEeTzrhL2iivJ&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1A6hqS6tHe%2F%3Fmibextid%3DwwXIfr" target="_blank" rel="noopener" aria-label="Facebook Saiano Garage"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.02 4.388 11.015 10.125 11.9v-8.412H7.078v-3.488h3.047V9.413c0-3.016 1.792-4.688 4.533-4.688 1.312 0 2.686.236 2.686.236v2.97h-1.514c-1.491 0-1.956.93-1.956 1.886v2.256h3.328l-.532 3.488h-2.796v8.412C19.612 23.088 24 18.093 24 12.073Z"/></svg></a><a href="https://www.instagram.com/saianogarage/" target="_blank" rel="noopener" aria-label="Instagram Saiano Garage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r=".8" fill="currentColor" stroke="none"/></svg></a></span></div></footer>
 <script>
 const carsUrl = 'content/cars.json';
 async function loadCars(){
